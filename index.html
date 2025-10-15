@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kaaftoon | Your Online Shopping Destination</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        /* Custom colors for Kaaftoon (Trust/Primary: Blue, Action/Accent: Amber) */
+        :root {
+            --color-primary: #3730a3; /* Indigo 800 */
+            --color-accent: #f59e0b;  /* Amber 500 */
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f9fafb;
+        }
+        .text-primary { color: var(--color-primary); }
+        .bg-primary { background-color: var(--color-primary); }
+        .text-accent { color: var(--color-accent); }
+        .bg-accent { background-color: var(--color-accent); }
+        
+        .btn-accent {
+            background-color: var(--color-accent);
+            color: white;
+            transition: background-color 0.3s, transform 0.2s;
+        }
+        .btn-accent:hover {
+            background-color: #d97706; /* Amber 700 */
+            transform: translateY(-1px);
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Header / Navigation Bar -->
+    <header class="bg-white shadow-lg sticky top-0 z-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex justify-between items-center">
+            
+            <!-- Logo -->
+            <a href="#" class="flex items-center space-x-2">
+                <span class="text-3xl font-extrabold text-primary">Kaaftoon</span>
+            </a>
+
+            <!-- Search Bar (Desktop) -->
+            <div class="hidden lg:block w-full max-w-xl mx-8">
+                <div class="relative">
+                    <input type="text" placeholder="Search for products, categories, and brands..." 
+                           class="w-full p-3 pl-10 border border-gray-200 rounded-full focus:ring-accent focus:border-accent shadow-sm">
+                    <svg class="absolute left-3 top-1/2 transform -translate-y-1/2 w-5 h-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+                </div>
+            </div>
+
+            <!-- Actions (Cart & User) -->
+            <div class="flex items-center space-x-6">
+                
+                <!-- Cart Icon -->
+                <button class="relative p-2 text-gray-600 hover:text-accent transition duration-150">
+                    <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                    <!-- Badge (Placeholder) -->
+                    <span class="absolute top-0 right-0 inline-flex items-center justify-center px-2 py-1 text-xs font-bold leading-none text-white transform translate-x-1/2 -translate-y-1/2 bg-red-600 rounded-full">3</span>
+                </button>
+
+                <!-- User Icon -->
+                <button class="p-2 text-gray-600 hover:text-accent transition duration-150 hidden sm:block">
+                    <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path></svg>
+                </button>
+
+                <!-- Mobile Menu Button (Toggle - Hidden on Desktop) -->
+                <button class="p-2 lg:hidden text-primary focus:outline-none">
+                    <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+    
+    <main>
+        
+        <!-- Hero Section / Banner -->
+        <section class="bg-primary text-white py-16 md:py-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight mb-4">
+                    <span class="text-accent">Shop Smart, Live Better</span>
+                </h2>
+                <p class="text-xl opacity-90 mb-8 max-w-3xl mx-auto">
+                    Find everything you need, from electronics to fashion, delivered right to your door. The best shopping experience starts here.
+                </p>
+                <button class="btn-accent px-8 py-3 rounded-xl font-bold text-lg shadow-xl hover:shadow-2xl">
+                    Start Shopping Now
+                </button>
+            </div>
+        </section>
+
+        <!-- Featured Categories -->
+        <section class="py-16 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h3 class="text-3xl font-bold text-center mb-10">Popular Categories</h3>
+                
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                    
+                    <!-- Category Card 1: Electronics -->
+                    <div class="text-center p-4 rounded-xl shadow-lg hover:shadow-xl transition duration-300">
+                        <div class="w-full h-32 bg-gray-100 flex items-center justify-center rounded-lg mb-3">
+                            <!-- Laptop Icon -->
+                            <svg class="w-12 h-12 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3m-11-8h14.5a2 2 0 012 2v8a2 2 0 01-2 2H2.75a2 2 0 01-2-2v-8a2 2 0 012-2z"></path></svg>
+                        </div>
+                        <p class="font-semibold text-lg hover:text-accent">Electronics</p>
+                    </div>
+
+                    <!-- Category Card 2: Fashion -->
+                    <div class="text-center p-4 rounded-xl shadow-lg hover:shadow-xl transition duration-300">
+                        <div class="w-full h-32 bg-gray-100 flex items-center justify-center rounded-lg mb-3">
+                            <!-- T-shirt Icon -->
+                            <svg class="w-12 h-12 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354l-4.146 4.147-1.414-1.414 5.56-5.56 5.56 5.56-1.414 1.414L12 4.354zM12 15a3 3 0 100-6 3 3 0 000 6zM21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        </div>
+                        <p class="font-semibold text-lg hover:text-accent">Clothing & Apparel</p>
+                    </div>
+
+                    <!-- Category Card 3: Home & Living -->
+                    <div class="text-center p-4 rounded-xl shadow-lg hover:shadow-xl transition duration-300">
+                        <div class="w-full h-32 bg-gray-100 flex items-center justify-center rounded-lg mb-3">
+                            <!-- House Icon -->
+                            <svg class="w-12 h-12 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7m-9 9v1a2 2 0 002 2h2a2 2 0 002-2v-1m-4 0v-2m0 2h4m-4 0h-4"></path></svg>
+                        </div>
+                        <p class="font-semibold text-lg hover:text-accent">Home & Kitchen</p>
+                    </div>
+
+                    <!-- Category Card 4: Beauty -->
+                    <div class="text-center p-4 rounded-xl shadow-lg hover:shadow-xl transition duration-300">
+                        <div class="w-full h-32 bg-gray-100 flex items-center justify-center rounded-lg mb-3">
+                            <!-- Cosmetic Icon -->
+                            <svg class="w-12 h-12 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0l-2.2-2.2a1 1 0 00-1.4 0l-2.2 2.2a1 1 0 000 1.4l2.2 2.2a1 1 0 001.4 0l2.2-2.2a1 1 0 000-1.4zM12 18h.01"></path></svg>
+                        </div>
+                        <p class="font-semibold text-lg hover:text-accent">Health & Beauty</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Products Grid -->
+        <section class="py-16 bg-gray-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h3 class="text-3xl font-bold text-center mb-10">Today's Best Sellers</h3>
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                    
+                    <!-- Product Card 1 -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden transition duration-300 hover:shadow-2xl">
+                        <!-- Placeholder Image URL -->
+                        <img src="https://placehold.co/600x400/3730a3/ffffff?text=Smartphone" alt="Smartphone" class="w-full h-48 object-cover">
+                        <div class="p-4">
+                            <h4 class="text-xl font-semibold mb-1 truncate">Latest Model Smartphone</h4>
+                            <p class="text-gray-500 mb-2">Electronics</p>
+                            <div class="flex justify-between items-center">
+                                <span class="text-2xl font-bold text-accent">$499.00</span>
+                                <button class="bg-primary text-white p-2 rounded-full hover:bg-indigo-700 transition duration-300">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path></svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 2 -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden transition duration-300 hover:shadow-2xl">
+                        <!-- Placeholder Image URL -->
+                        <img src="https://placehold.co/600x400/f59e0b/ffffff?text=Traditional+Dress" alt="Traditional Dress" class="w-full h-48 object-cover">
+                        <div class="p-4">
+                            <h4 class="text-xl font-semibold mb-1 truncate">Premium Traditional Dress</h4>
+                            <p class="text-gray-500 mb-2">Fashion</p>
+                            <div class="flex justify-between items-center">
+                                <span class="text-2xl font-bold text-accent">$75.50</span>
+                                <button class="bg-primary text-white p-2 rounded-full hover:bg-indigo-700 transition duration-300">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path></svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 3 -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden transition duration-300 hover:shadow-2xl">
+                        <!-- Placeholder Image URL -->
+                        <img src="https://placehold.co/600x400/10b981/ffffff?text=Smart+Watch" alt="Smart Watch" class="w-full h-48 object-cover">
+                        <div class="p-4">
+                            <h4 class="text-xl font-semibold mb-1 truncate">High-end Smart Watch</h4>
+                            <p class="text-gray-500 mb-2">Electronics</p>
+                            <div class="flex justify-between items-center">
+                                <span class="text-2xl font-bold text-accent">$120.99</span>
+                                <button class="bg-primary text-white p-2 rounded-full hover:bg-indigo-700 transition duration-300">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path></svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 4 -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden transition duration-300 hover:shadow-2xl">
+                        <!-- Placeholder Image URL -->
+                        <img src="https://placehold.co/600x400/9333ea/ffffff?text=Coffee+Maker" alt="Coffee Maker" class="w-full h-48 object-cover">
+                        <div class="p-4">
+                            <h4 class="text-xl font-semibold mb-1 truncate">Automatic Coffee Maker</h4>
+                            <p class="text-gray-500 mb-2">Home & Kitchen</p>
+                            <div class="flex justify-between items-center">
+                                <span class="text-2xl font-bold text-accent">$59.99</span>
+                                <button class="bg-primary text-white p-2 rounded-full hover:bg-indigo-700 transition duration-300">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path></svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                
+                <div class="text-center mt-12">
+                    <button class="bg-white text-primary border-2 border-primary px-8 py-3 rounded-xl font-bold text-lg shadow-lg hover:bg-primary/10 transition duration-300">
+                        View All Products
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Newsletter CTA Banner -->
+        <section class="bg-accent py-16">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white">
+                <h2 class="text-3xl font-extrabold mb-4">Never Miss a Deal!</h2>
+                <p class="text-xl opacity-90 mb-8">Sign up for our newsletter to get the latest sales and exclusive discounts.</p>
+                
+                <form action="#" method="POST" class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-4">
+                    <input type="email" placeholder="Enter your email address" class="w-full sm:w-2/3 p-3 rounded-xl text-gray-800 focus:ring-primary focus:border-primary" required>
+                    <button type="submit" class="bg-primary text-white px-6 py-3 rounded-xl font-bold text-lg hover:bg-indigo-900 transition duration-300 shadow-md">
+                        Subscribe
+                    </button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 border-b border-gray-700 pb-8 mb-8">
+                
+                <!-- Logo & Description -->
+                <div>
+                    <h5 class="text-2xl font-extrabold text-accent mb-3">Kaaftoon</h5>
+                    <p class="text-gray-400 text-sm">Your reliable online marketplace, connecting quality products with the Puntland community.</p>
+                </div>
+
+                <!-- Customer Service -->
+                <div>
+                    <h6 class="text-lg font-semibold mb-4">Customer Service</h6>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li><a href="#" class="hover:text-accent transition duration-150">Help Center</a></li>
+                        <li><a href="#" class="hover:text-accent transition duration-150">Track Order</a></li>
+                        <li><a href="#" class="hover:text-accent transition duration-150">Returns & Refunds</a></li>
+                    </ul>
+                </div>
+
+                <!-- Policy Links -->
+                <div>
+                    <h6 class="text-lg font-semibold mb-4">Legal & Policies</h6>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li><a href="#" class="hover:text-accent transition duration-150">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-accent transition duration-150">Terms of Service</a></li>
+                        <li><a href="#" class="hover:text-accent transition duration-150">Shipping Information</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h6 class="text-lg font-semibold mb-4">Contact</h6>
+                    <p class="text-gray-400 text-sm">Bossaso, Puntland</p>
+                    <p class="text-accent font-medium mt-2 text-sm">
+                        <a href="tel:5559876543">(555) 987-6543</a>
+                    </p>
+                    <p class="text-accent font-medium text-sm">
+                        <a href="mailto:support@kaaftoon.com">support@kaaftoon.com</a>
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- Copyright -->
+            <div class="text-center text-gray-500 pt-4 text-sm">
+                &copy; 2025 Kaaftoon. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
